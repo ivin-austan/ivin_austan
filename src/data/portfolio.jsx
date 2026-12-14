@@ -3,7 +3,7 @@ export const profile = {
   stackLine: "React.js | Node.js | PostgreSQL | Azure", location: "Abu Dhabi, UAE", opportunityLocation: "Abu Dhabi, UAE ↔ India",
   experience: "5+ Years in Technology", professionalExperience: "Approximately 6 years", technologyExperience: "5.5 years",
   visaStatus: "Active", noticePeriod: "30 days", employer: "Galfar Engineering & Contracting WLL Emirates",
-  availability: "Open to Full-Time, Part-Time, Contract & Freelance Opportunities", relocation: "Open to International Opportunities",
+  availability: "Open to Opportunities", relocation: "Open to International Opportunities",
   collaboration: "Open to company and product collaborations",
   mentoring: "Available for developer mentoring",
   preferredRoles: "Full Stack, Frontend & Software Engineering", workPreference: "Full-time, part-time, contract or freelance · on-site, hybrid or remote",

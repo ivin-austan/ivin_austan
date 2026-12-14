@@ -1,3 +1,5 @@
+import { profile } from "../../data/portfolio";
+
 const values = [
   ["Independent ownership", "Comfortable moving from stakeholder discussions and solution design through development, deployment and ongoing support."],
   ["Production perspective", "Experience supporting business-critical enterprise systems and resolving issues across interface, service and database layers."],
@@ -17,8 +19,9 @@ export default function RecruiterValue() {
           A full-stack engineer who can own the complete delivery journey.
         </h2>
         <div className="recruiter-ready">
-          <i /> Open to full-time, part-time, contract and freelance opportunities
+          <i /> {profile.availability}
         </div>
+        <p className="recruiter-work-preference">{profile.workPreference}</p>
       </div>
       <div className="value-grid">
         {values.map(([title, description], index) => (
