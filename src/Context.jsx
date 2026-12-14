@@ -7,7 +7,7 @@ const Context = ({ children }) => {
   // Use a new preference key so visitors who inherited the former dark default
   // start in light mode, while choices made from now on are still remembered.
   const [theme, setTheme] = useState(
-    () => localStorage.getItem("portfolio-theme-v2") || "dark",
+    () => localStorage.getItem("portfolio-theme-v2") || "light",
   );
 
   useEffect(() => {

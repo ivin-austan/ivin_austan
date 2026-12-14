@@ -1,0 +1,10 @@
+export { default as Achievements } from "./Achievements";
+export { default as Contact } from "./Contact";
+export { default as Experience } from "./Experience";
+export { default as Expertise } from "./Expertise";
+export { default as FeaturedProjects } from "./FeaturedProjects";
+export { default as Footer } from "./Footer";
+export { default as IndustryExperience } from "./IndustryExperience";
+export { default as Overview } from "./Overview";
+export { default as RecruiterValue } from "./RecruiterValue";
+export { default as Stack } from "./Stack";
